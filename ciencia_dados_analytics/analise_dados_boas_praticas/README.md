@@ -192,7 +192,7 @@ O Observatório de Dados dos Entregadores por Aplicativo está organizado como u
 | Módulo | Área | Situação |
 |---|---|---|
 | I | Engenharia de Dados | Concluído |
-| II | Análise de Dados e Boas Práticas | Desenvolvido |
+| II | Análise de Dados e Boas Práticas | Concluído |
 | III | Machine Learning e Analytics | Desenvolvimento futuro |
 
 A continuidade da investigação poderá contemplar o aprofundamento das classificações ocupacionais, a incorporação de procedimentos estatísticos inferenciais e a articulação dos resultados quantitativos com investigações etnográficas sobre o trabalho mediado por plataformas digitais.
