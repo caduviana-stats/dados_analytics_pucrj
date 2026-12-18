@@ -1,12 +1,14 @@
+**Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio)**  
+**Autor:** Carlos Eduardo Pereira Viana
+**Matrícula:** 4052026000806  
+
+**Data:** Setembro/2026
+<br><br>
+<br><br>
 
 # Observatório de Dados dos Entregadores por Aplicativo — Módulo II
 
 ## Rendimentos, jornadas e proteção social: uma análise exploratória do trabalho por plataformas digitais no Brasil
-
-**Autor:** Carlos Eduardo Pereira Viana  
-**Instituição:** PUC-Rio  
-**Curso:** Ciência de Dados e Analytics  
-**Módulo:** Análise de Dados e Boas Práticas  
 
 ---
 
