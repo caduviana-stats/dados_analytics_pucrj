@@ -5,7 +5,6 @@
 **Data:** Dezembro/2026
 <br><br>
 <br><br>
-
 # Observatório de Dados dos Entregadores por Aplicativo — Módulo II
 
 ## Rendimentos, jornadas e proteção social: uma análise exploratória do trabalho por plataformas digitais no Brasil
